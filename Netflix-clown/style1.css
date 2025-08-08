@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000; /* Dark background to match the design */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.form-container {
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent black */
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.email-input {
+    border: none;
+    border-radius: 3px;
+    padding: 10px;
+    font-size: 16px;
+    width: 250px;
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent white */
+    outline: none;
+}
+
+.email-input::placeholder {
+    color: #aaa; /* Light placeholder text */
+}
+
+.get-started-button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #e50914; /* Netflix red */
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.get-started-button:hover {
+    background-color: #f40612; /* Lighter red on hover */
+}

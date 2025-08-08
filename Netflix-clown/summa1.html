@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="preconnect" href="https://fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Play&display=swap" rel="stylesheet"> 
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="summa1.css">
+        <title>NETFLIX-Home</title>
+    </head>
+    <body>
+      <nav class="navbar navbar-default">
+        <div class="container-fluid">
+          <div class="navbar-header">
+            <img src="title2.png" height="60px" width="120px" class="navbar-brand">
+          </div>
+          <ul class="nav navbar-nav">
+            <li><a href="aftersign.htm">Home</a></li>
+            <li><a href="#">Movies</a></li>
+            <li><a href="#">TV Shows</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropbtn">Categories</a>
+              <div class="dropdown-content">
+                <a href="#">Horror</a>
+                <a href="#">Romantic</a>
+                <a href="#">Action</a>
+                <a href="#">Comedy</a>
+                <a href="#">Sci-Fi</a>
+                <a href="#">Kids</a>
+                <a href="#">Documentary</a>
+              </div>
+            </li>
+            <li><a href="#">Newly Arrived</a></li>
+          </ul>
+          <form class="navbar-form navbar-right" action="/action_page.php">
+            <div class="input-group">
+              <input type="text" class="form-control" placeholder="Search" name="search">
+              <div class="input-group-btn">
+                <button class="btn btn-default" type="submit">
+                  <i class="glyphicon glyphicon-search"></i>
+                </button>
+              </div>
+              <ul class="nav navbar-nav">
+                <li><a href="login.html">Log Out</a></li>
+              </ul>
+            </div>
+          </form>
+        </div>
+      </nav>
+      
+      <div class="banner">
+        <div class="banner__contents">
+          <h2 class="banner__title">Locke & Keys</h2>
+          <div class="banner__description">
+            The "Locke & Key" series is a fantasy horror drama based on the comic book series of the same name by Joe Hill and Gabriel Rodríguez.
+          </div>
+          <button class="banner__button">Play Now</button>
+        </div>
+      </div>
+
+      <section>
+        <h2>Coming Soon</h2>    
+        <div class="row__posters">
+          <div class="image-container">
+            <img src="https://static.moviecrow.com/gallery/20250127/241022-Jana%20Nayagan%20Vijay%20Second%20Look%20Naan%20Anai%20Ittal%20MGR%20Enga%20Veetu%20Pillai%201965.jpg" alt="Movie 1">
+            <button class="hover-button" data-show="movie1">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="https://m.media-amazon.com/images/M/MV5BMzc1YjNiZGUtOTI1OS00YzRkLTllZmUtZTNhNWJmOWNmZWRlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Movie 2">
+            <button class="hover-button" data-show="movie2">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="wed.jpeg" alt="Movie 3">
+            <button class="hover-button" data-show="movie3">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="st.jpeg" alt="Movie 4">
+            <button class="hover-button" data-show="movie4">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="sq.jpeg" alt="Movie 5">
+            <button class="hover-button" data-show="movie5">Watch Now</button>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3>New Release</h3>
+        <div class="row__posters">
+          <div class="image-container">
+            <img src="today.jpg" alt="New Release 1">
+            <button class="hover-button" data-show="new1">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="leo.jpeg" alt="New Release 2">
+            <button class="hover-button" data-show="new2">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="amaran.jpg" alt="New Release 3">
+            <button class="hover-button" data-show="new3">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="sq2.jpg" alt="New Release 4">
+            <button class="hover-button" data-show="new4">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="good.jpeg" alt="New Release 5">
+            <button class="hover-button" data-show="new5">Watch Now</button>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3>Popular Series</h3>
+        <div class="row__posters">
+          <div class="image-container">
+            <img src="alice.jpeg" alt="Popular Series 1">
+            <button class="hover-button" data-show="series1">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="moneyheist.jpg" alt="Popular Series 2">
+            <button class="hover-button" data-show="series2">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="st.jpg" alt="Popular Series 3">
+            <button class="hover-button" data-show="series3">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="https://th.bing.com/th/id/OIP.i6njI4mxJw4PGDDYvcRdTwHaLH?rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3" alt="Popular Series 4">
+            <button class="hover-button" data-show="series4">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="breakingbad.jpg" alt="Popular Series 5">
+            <button class="hover-button" data-show="series5">Watch Now</button>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3>NETFLIX Originals</h3>
+        <div class="row__posters">
+          <div class="image-container">
+            <img src="frd.jpg" class="row__posterLarge" alt="Netflix Original 1">
+            <button class="hover-button" data-show="original1">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="allu1.jpg" class="row__posterLarge" alt="Netflix Original 2">
+            <button class="hover-button" data-show="original2">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="jagame.jpg" class="row__posterLarge" alt="Netflix Original 3">
+            <button class="hover-button" data-show="original3">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="never2.jpeg" class="row__posterLarge" alt="Netflix Original 4">
+            <button class="hover-button" data-show="original4">Watch Now</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="carousel-container">
+        <div class="carousel">
+            <div class="slide slide-1">
+                <div class="slide-content">
+                    <button class="watch-now-btn" data-show="slide1">
+                        Watch Now
+                        <div class="play-icon"></div>
+                    </button>
+                </div>
+            </div>
+            <div class="slide slide-2">
+                <div class="slide-content">
+                    <button class="watch-now-btn" data-show="slide2">
+                        Watch Now
+                        <div class="play-icon"></div>
+                    </button>
+                </div>
+            </div>
+            <div class="slide slide-3">
+                <div class="slide-content">
+                    <button class="watch-now-btn" data-show="slide3">
+                        Watch Now
+                        <div class="play-icon"></div>
+                    </button>
+                </div>
+            </div>
+            <div class="slide slide-4">
+                <div class="slide-content">
+                    <button class="watch-now-btn" data-show="slide4">
+                        Watch Now
+                        <div class="play-icon"></div>
+                    </button>
+                </div>
+            </div>
+            <div class="slide slide-5">
+                <div class="slide-content">
+                    <button class="watch-now-btn" data-show="slide5">
+                        Watch Now
+                        <div class="play-icon"></div>
+                    </button>
+                </div>
+            </div>
+        </div>
+      </div>
+
+      <section>
+        <h3>Blockbuster Movies</h3>
+        <div class="row__posters">
+          <div class="image-container">
+            <img src="booth.jpg" class="row__posterLarge" alt="Blockbuster 1">
+            <button class="hover-button" data-show="blockbuster1">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="remo.jpg" class="row__posterLarge" alt="Blockbuster 2">
+            <button class="hover-button" data-show="blockbuster2">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="lost.jpeg" class="row__posterLarge" alt="Blockbuster 3">
+            <button class="hover-button" data-show="blockbuster3">Watch Now</button>
+          </div>
+          <div class="image-container">
+            <img src="dragon.jpeg" class="row__posterLarge" alt="Blockbuster 4">
+            <button class="hover-button" data-show="blockbuster4">Watch Now</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="detailsModal" class="details-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Show Title</h2>
+                <span class="close-btn">&times;</span>
+            </div>
+            <div class="modal-body">
+                <img id="modal-poster" class="modal-poster" src="" alt="Show Poster">
+                <div class="modal-details">
+                    <p id="modal-genre"><strong>Genre:</strong> </p>
+                    <p id="modal-rating"><strong>Rating:</strong> </p>
+                    <p id="modal-release"><strong>Release Date:</strong> </p>
+                    <p id="modal-cast"><strong>Cast:</strong> </p>
+                    <p id="modal-synopsis"><strong>Synopsis:</strong> </p>
+                    <button id="play-button" class="play-button">Play Now</button>
+                </div>
+            </div>
+        </div>
+      </div>
+
+      <script>
+        // Show data
+        const showData = {
+           
+            "new1": {
+                title: "Love Today",
+                image: "today.jpg",
+                genre: "Comedy | Romance | Drama",
+                rating: "U/A 16+",
+                release: "2022",
+                cast: "Pradeep Ranganathan, Ivana, Raveena Ravi",
+                playLink: "https://www.netflix.com/title/80192098",
+                synopsis: "A couple is forced to swap phones for a day by the girl's father, leading to hilarious and dramatic consequences."
+            },
+            "series1": {
+                title: "Alice in Borderland",
+                image: "alice.jpeg",
+                genre: "Sci-Fi | Thriller | Drama",
+                rating: "TV-MA",
+                release: "2020",
+                cast: "Kento Yamazaki, Tao Tsuchiya",
+                synopsis: "An aimless gamer and his friends find themselves in a parallel Tokyo where they must compete in dangerous games to survive."
+            },
+            "original1": {
+                title: "Friday Night Plan",
+                image: "frd.jpg",
+                genre: "Comedy | Drama",
+                rating: "TV-14",
+                release: "2023",
+                cast: "Babil Khan, Amrith Jayan",
+                synopsis: "Two brothers sneak out to attend a party while their mother is away, leading to a night of unexpected adventures."
+            },
+            "slide1": {
+                title: "Dead to Me",
+                image: "file:///e:/Projects/1.Netflix/dead.jpg",
+                genre: "Comedy | Drama | Mystery",
+                rating: "TV-MA",
+                release: "2019",
+                cast: "Christina Applegate, Linda Cardellini",
+                synopsis: "A hotheaded widow searching for the hit-and-run driver who mowed down her husband befriends an eccentric optimist who isn't quite what she seems."
+            }
+            // Add more show data as needed
+        };
+
+        // Modal elements
+        const modal = document.getElementById('detailsModal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalPoster = document.getElementById('modal-poster');
+        const modalGenre = document.getElementById('modal-genre');
+        const modalRating = document.getElementById('modal-rating');
+        const modalRelease = document.getElementById('modal-release');
+        const modalCast = document.getElementById('modal-cast');
+        const modalSynopsis = document.getElementById('modal-synopsis');
+        const playButton = document.getElementById('play-button');
+        const closeBtn = document.querySelector('.close-btn');
+
+        // Add click event to all Watch Now buttons
+        document.querySelectorAll('.hover-button, .watch-now-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const showId = this.getAttribute('data-show');
+                const showInfo = showData[showId];
+                
+                if (showInfo) {
+                    modalTitle.textContent = showInfo.title;
+                    modalPoster.src = showInfo.image;
+                    modalGenre.innerHTML = `<strong>Genre:</strong> ${showInfo.genre}`;
+                    modalRating.innerHTML = `<strong>Rating:</strong> ${showInfo.rating}`;
+                    modalRelease.innerHTML = `<strong>Release Date:</strong> ${showInfo.release}`;
+                    modalCast.innerHTML = `<strong>Cast:</strong> ${showInfo.cast}`;
+                    modalSynopsis.innerHTML = `<strong>Synopsis:</strong> ${showInfo.synopsis}`;
+                    
+                    modal.style.display = 'flex';
+                }
+            });
+        });
+
+        // Close modal
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+
+        // Play button functionality
+        playButton.addEventListener('click', () => {
+            alert('https://www.netflix.com/title/80192098');
+            
+            // In a real implementation, this would redirect to the streaming page
+        });
+      </script>
+    </body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            background: url('mainposter.jpg') no-repeat center center fixed;
+            background-size: cover;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .pricing-container {
+            display: flex;
+            gap: 20px;
+        }
+        .plan {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .plan-header {
+            font-size: 20px;
+            font-weight: bold;
+            padding: 10px;
+            color: white;
+            border-radius: 10px 10px 0 0;
+        }
+        .mobile { background: linear-gradient(135deg, #1e3c72, #2a5298); }
+        .basic { background: linear-gradient(135deg, #3b82f6, #6366f1); }
+        .standard { background: linear-gradient(135deg, #9333ea, #c084fc); }
+        .premium { background: linear-gradient(135deg, #b91c1c, #ef4444); }
+        .plan-price { font-size: 24px; font-weight: bold; margin: 80px 0; }
+        .features { font-size: 14px; line-height: 1.5;font-weight: bold; }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #e50914;
+            color: #fff;
+            border: none;
+           
+            
+            display: flex;
+            align-items: center;
+            gap: 500px;
+        }
+
+        button:hover {
+            background-color: #f40612;
+        }
+
+        button span {
+            font-size: 20px;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body>
+    <img src="title2.png" height="75px" width="150px" style="justify-content: center;">
+        
+    <div class="pricing-container">
+        <div class="plan">
+            <div class="plan-header mobile">Mobile<br>480p</div>
+            <div class="plan-price">MONTHLY <br>₹149</div>
+            <div class="features">Video Quality<br>Fair quality<hr><br>Resolution:480p Resolution<hr><br>Supported Device:Mobile & Tablet only<hr><br>Devices You Can Watch At Same Time:1 device streaming<hr><br>Downloaded Device:1 download device</div>
+            <br><br><a href="p149.html" style="text-decoration: none;"><button class="btn-primary" >Pay Now</button></a>
+        </div>
+        <div class="plan">
+            <div class="plan-header basic">Basic<br>720p</div>
+            <div class="plan-price">MONTHLY<br>₹199</div>
+            <div class="features">Video Quality<br>Good quality<hr><br>Resolution:720p (HD) Resolution<hr><br>Supported Device:TV, Computer, Mobile, Tablet<hr><br>Devices You Can Watch At Same Time:1 device streaming<hr><br>Downloaded Device:1 download device</div>
+            <br><br><a href="p149.html" style="text-decoration: none;"><button class="btn-primary" >Pay Now</button></a>
+        </div>
+        <div class="plan">
+            <div class="plan-header standard">Standard<br>1080p</div>
+            <div class="plan-price">MONTHLY<br>₹499</div>
+            <div class="features">Video Quality<br>Great quality<hr><br>Resolution:1080p (Full HD)<hr><br>Suppoterd Device:TV, Computer, Mobile, Tablet<hr><br>Devices You Can Watch At Same Time:2 devices streaming<hr><br>Downloaded Device:2 download devices</div>
+            <br><br><a href="p149.html" style="text-decoration: none;"><button class="btn-primary" >Pay Now</button></a>
+        </div>
+        <div class="plan">
+            <div class="plan-header premium">Premium<br>4K + HDR</div>
+            <div class="plan-price">MONTHLY<br>₹649</div>
+            <div class="features">Video Quality<br>Best quality<hr><br>Resolution:4K (Ultra HD) + HDR<hr><br>Supported Device:TV, Computer, Mobile, Tablet<hr><br>Devices You Can Watch At Same Time:4 devices streaming<hr><br>Downloaded Device:6 download devices</div>
+            <br><br><a href="p149.html" style="text-decoration: none;"><button class="btn-primary" >Pay Now</button></a>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,441 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #000;
+    color: white;
+    margin: 0;
+    padding-top: 80px;
+    overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #000;
+    border: none;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-brand img {
+    height: 60px;
+    width: 120px;
+    margin-left: 30px;
+}
+
+.navbar-nav li a {
+    font-size: 16px;
+    color: white;
+    padding: 12px 18px;
+    transition: all 0.3s;
+}
+
+.navbar-nav li a:hover {
+    color: #e50914;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 180px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 4px;
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.navbar-form {
+    margin-right: 30px;
+}
+
+.navbar-form .form-control {
+    background-color: rgba(255,255,255,0.1);
+    border: none;
+    color: white;
+    width: 250px;
+}
+
+.navbar-form .btn-default {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    margin-left: -5px;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    background-image: url('https://picfiles.alphacoders.com/556/556259.png');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    min-height: 500px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 100px;
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(to top, #000, transparent);
+}
+
+.banner__contents {
+    margin-left: 60px;
+    max-width: 600px;
+    z-index: 1;
+}
+
+.banner__title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.banner__description {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.banner__button {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.banner__button:hover {
+    background-color: #f40612;
+    transform: scale(1.05);
+}
+
+/* ===== CONTENT SECTIONS ===== */
+section {
+    padding: 40px 60px;
+}
+
+h2, h3 {
+    margin: 30px 0 20px;
+    font-weight: bold;
+    text-align: left;
+    font-family: 'Fredoka One', cursive;
+}
+
+h2 {
+    font-size: 2.2rem;
+}
+
+h3 {
+    font-size: 1.8rem;
+}
+
+/* ===== IMAGE CONTAINERS ===== */
+.image-container {
+    position: relative;
+    display: inline-block;
+    margin: 15px;
+    transition: transform 0.3s;
+    width: 220px;
+    height: 330px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.image-container:hover {
+    transform: scale(1.05);
+}
+
+.image-container:hover img {
+    transform: scale(1.1);
+}
+
+.hover-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.image-container:hover .hover-button {
+    opacity: 1;
+    visibility: visible;
+}
+
+.hover-button:hover {
+    background-color: #f40612;
+    transform: translate(-50%, -50%) scale(1.05);
+}
+
+/* ===== ROW POSTERS ===== */
+.row__posters {
+    display: flex;
+    overflow-x: auto;
+    padding: 25px 0;
+    scrollbar-width: none;
+}
+
+.row__posters::-webkit-scrollbar {
+    display: none;
+}
+
+.row__poster {
+    width: 220px;
+    height: 330px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 4px;
+    transition: transform 0.3s;
+}
+
+.row__poster:hover {
+    transform: scale(1.08);
+}
+
+.row__posterLarge {
+    height: 380px;
+}
+
+/* ===== CAROUSEL ===== */
+.carousel-container {
+    width: 100%;
+    overflow: hidden;
+    margin: 50px 0;
+    position: relative;
+    border-radius: 8px;
+}
+
+.carousel {
+    display: flex;
+    width: 500%;
+    height: 75vh;
+    min-height: 550px;
+    animation: autoSlide 25s infinite;
+}
+
+.slide {
+    width: 20%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.slide-1 {
+    background-image: url('file:///e:/Projects/1.Netflix/dead.jpg');
+}
+
+.slide-2 {
+    background-image: url('https://m.media-amazon.com/images/S/pv-target-images/bde31c9e37c5a03ce5dfb338cd19bf1720de7d477d3ecb2c8c06efb3f770f840.jpg');
+}
+
+.slide-3 {
+    background-image: url('https://wallpapers.com/images/hd/dark-netflix-y4od003545gol7q3.jpg');
+}
+
+.slide-4 {
+    background-image: url('https://wallpapercave.com/wp/wp4096785.jpg');
+}
+
+.slide-5 {
+    background-image: url('https://img1.hulu.com/user/v3/artwork/cab878c4-ffb2-4fe6-a74a-aa2345bab6a5?base_image_bucket_name=image_manager&base_image=09e1597f-4655-4fd2-a58b-b4863af69dc0&size=1200x630&format=jpeg&operations=[%7B%22gradient_vector%22:%22(0%2C0%2C0%2C0.5)%7C(0%2C0%2C0%2C0)%7C(0%2C600)%7C(0%2C240)%22%7D%2C%7B%22overlay%22:%7B%22position%22:%22SouthEast%7C(30%2C30)%22%2C%22operations%22:[%7B%22image%22:%22image_manager%7Cef52f8ee-415a-4fe6-af3c-43b7212de6cd%22%7D%2C%7B%22resize%22:%22204x204%7Cmax%22%7D%2C%7B%22extent%22:%22204x204%22%7D]%7D%7D%2C]');
+}
+
+.slide-content {
+    position: absolute;
+    bottom: 120px;
+    left: 60px;
+    max-width: 550px;
+    color: white;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+}
+
+.watch-now-btn {
+    background: linear-gradient(45deg, #e50914, #f40612);
+    color: white;
+    padding: 14px 32px;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 25px;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.watch-now-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(229, 9, 20, 0.4);
+}
+
+.play-icon {
+    width: 0;
+    height: 0;
+    border-left: 8px solid white;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    margin-left: 10px;
+}
+
+/* ===== MODAL ===== */
+.details-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.95);
+    z-index: 1001;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #111;
+    width: 85%;
+    max-width: 850px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 40px rgba(0,0,0,0.8);
+    position: relative;
+}
+
+.modal-header {
+    padding: 25px;
+    background-color: #e50914;
+    color: white;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 32px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-btn:hover {
+    color: #ddd;
+}
+
+.modal-body {
+    padding: 35px;
+    display: flex;
+}
+
+.modal-poster {
+    width: 320px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 35px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+.modal-details {
+    flex: 1;
+}
+
+.modal-title {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: white;
+    font-weight: 800;
+}
+
+.modal-text {
+    margin-bottom: 18px;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+.modal-text strong {
+    color: #e50914;
+    font-weight: bold;
+}
+
+.play-button {
+    background-color: #e50914;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 35px;
+    width: 100%;
+    transition: all 0.3s;
+}
+
+.play-button:hover {
+    background-color: #f40612;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(229, 9, 20, 0.4);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes autoSlide {
+    0%, 18% { transform: translateX(0%); }
+    20%, 38% { transform: translateX(-20%); }
+    40%, 58% { transform: translateX(-40%); }
+    60%, 78% { transform: translateX(-60%); }
+    80%, 98% { transform: translateX(-80%); }
+    100% { transform: translateX(0%); }
+}
